@@ -1,9 +1,9 @@
-const studetName = "Nasir";
+const studentName = "Nasir";
 let studentAge = 22;
 let semester = 3;
 const university = "Salim Habib university";
 
-console.log(studetName);
+console.log(studentName);
 console.log(studentAge);
 console.log(semester);
 console.log(university);
