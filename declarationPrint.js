@@ -12,3 +12,5 @@ semester = 4;   // Reassigning the value of semester variable
 console.log(semester);
 
 //const studentName = "Ali";  // This will throw an error because const variables cannot be reassigneds
+let studentage = 23;  // This will work because let variables can be reassigned 
+console.log(studentage);
