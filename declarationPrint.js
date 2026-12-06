@@ -1,0 +1,14 @@
+const studetName = "Nasir";
+let studentAge = 22;
+let semester = 3;
+const university = "Salim Habib university";
+
+console.log(studetName);
+console.log(studentAge);
+console.log(semester);
+console.log(university);
+
+semester = 4;   // Reassigning the value of semester variable
+console.log(semester);
+
+//const studentName = "Ali";  // This will throw an error because const variables cannot be reassigneds
