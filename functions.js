@@ -22,3 +22,10 @@ function sayHello() {
 }
 
 sayHello();  // Output: Hello, World!  
+
+function average(num1, num2) {
+    return (num1 + num2) / 2;
+}
+
+console.log(average(5, 10));  // Output: 7.5
+console.log(average(3, 4));   // Output: 3.5s
