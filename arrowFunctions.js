@@ -48,3 +48,53 @@ const cube = (x) => x * x * x;
 console.log(cube(3));  // Output: 27s
 
 const average = (num1, num2) => (num1 + num2) / 2;
+
+const arrayAverage = (marks) => {
+    let total = 0;
+    for (let mark of marks) {
+        total += mark;
+    }
+    console.log(total);
+    return total / marks.length;
+}
+
+let marks = [85, 78, 90, 65, 82];
+console.log(arrayAverage(marks));  // Output: 80
+
+const display = (num) => {
+    const square = (num) => num * num;
+    console.log(`The square of ${num} is ${square(num)}`);
+}
+display(5);  // Output: The square of 5 is 25
+
+const calculateGrade = (markss) => {
+    let grades = [];
+
+    for (let mark of markss) {
+
+        if (mark < 0 || mark > 100) {
+            grades.push("Invalid marks");
+        }
+        else if (mark >= 90) {
+            grades.push("A+");
+        }
+        else if (mark >= 80) {
+            grades.push("A");
+        }
+        else if (mark >= 70) {
+            grades.push("B");
+        }
+        else if (mark >= 60) {
+            grades.push("C");
+        }
+        else {
+            grades.push("Fail");
+        }
+    }
+
+    return grades;
+};
+
+let markss = [95, 82, 76, 65, 58, 45, -5, 105];
+
+console.log(calculateGrade(markss));  // Output: ["A+", "A", "B", "C", "Fail", "Fail", "Invalid marks", "Invalid marks"]
