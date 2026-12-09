@@ -25,3 +25,26 @@ sayHello();  // Output: Hello, World!
 //one parameter arrow function
 const square = x => x * x;  
 console.log(square(5));  // Output: 25
+
+const age = (x) => {
+    if (x >= 18) {
+        return "adult";
+    }
+    return "minor";
+}
+
+const percentage = (ObtainMarks, TotalMarks) => (ObtainMarks / TotalMarks) * 100;
+console.log(percentage(45, 50));  // Output: 90
+
+const great = () => "Hello Nasir";
+
+console.log(great);
+console.log(great());
+
+const introduuce = (name , age ) => console.log(`Hello, my name is ${name} and I am ${age} years old.`);
+introduuce("Nasir", 22); // Output: Hello, my name is Nasir and I am 22 years old.
+
+const cube = (x) => x * x * x;
+console.log(cube(3));  // Output: 27s
+
+const average = (num1, num2) => (num1 + num2) / 2;
